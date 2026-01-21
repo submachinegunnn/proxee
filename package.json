@@ -1,0 +1,18 @@
+{
+  "name": "web-sandbox-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hosted sandbox proxy with URL obfuscation and rewriting",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "node-fetch": "^2.6.12",
+    "rate-limiter-flexible": "^2.4.1"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
